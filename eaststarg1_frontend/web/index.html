@@ -18,21 +18,36 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#EFF3F0">
+  <meta name="description" content="Practise for Ontario's G1 knowledge test with East Star Driving School.">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="eaststarg1_frontend">
+  <meta name="apple-mobile-web-app-title" content="East Star G1">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>eaststarg1_frontend</title>
+  <title>East Star G1 Practice</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    body { background: #EFF3F0; }
+    #loading {
+      position: fixed; inset: 0; margin: auto;
+      width: min(260px, 60vw); height: auto;
+    }
+  </style>
 </head>
 <body>
+  <img id="loading" src="logo.png" alt="East Star Driving School">
+  <script>
+    window.addEventListener('flutter-first-frame', () => {
+      document.getElementById('loading')?.remove();
+    });
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

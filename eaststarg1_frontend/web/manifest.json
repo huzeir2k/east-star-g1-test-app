@@ -1,11 +1,11 @@
 {
-    "name": "eaststarg1_frontend",
-    "short_name": "eaststarg1_frontend",
+    "name": "East Star G1 Practice",
+    "short_name": "East Star G1",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#EFF3F0",
+    "theme_color": "#00623B",
+    "description": "Practise for Ontario's G1 knowledge test.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

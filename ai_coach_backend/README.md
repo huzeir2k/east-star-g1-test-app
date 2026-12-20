@@ -1,0 +1,87 @@
+# AI Coach Backend
+
+A tiny local server that powers the "AI Coach" feature in the East Star G1
+app. It answers student questions about the MTO Driver's Handbook, in
+whatever language the student asks in, using a RAG (Retrieval-Augmented
+Generation) pipeline over the handbook text — so answers stay grounded in
+the actual handbook instead of the model guessing.
+
+This is a **separate Dart project** (not part of the Flutter app) so the
+Flutter app never has to bundle an API key. It talks to Google's Gemini API
+directly over HTTPS using the `http` package — no SDK required.
+
+## One-time setup
+
+1. Get a free Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey).
+2. Install dependencies:
+   ```
+   cd ai_coach_backend
+   dart pub get
+   ```
+3. Build the handbook search index (embeds every chunk of the handbook —
+   only needs to be done once, or again if you edit `data/handbook.txt`):
+   ```
+   GEMINI_API_KEY=your_key_here dart run bin/build_index.dart
+   ```
+   This creates `data/handbook_index.json` (not committed to git). Progress
+   is saved along the way, so if it hits a rate limit or you stop it, run it
+   again to continue.
+
+## Running the server
+
+```
+GEMINI_API_KEY=your_key_here dart run bin/server.dart
+```
+
+By default it listens on `http://localhost:8080`, and only this computer can
+connect. Check it's up with:
+```
+curl http://localhost:8080/health
+```
+
+Optional environment variables:
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `PORT` | `8080` | Port to listen on |
+| `HOST` | `127.0.0.1` | Set to `0.0.0.0` to let other devices on your network connect |
+| `GEMINI_CHAT_MODEL` | `gemini-3.5-flash-lite` | Gemini model that writes the answers |
+
+Run the tests with `dart test`. They don't need an API key.
+
+## API
+
+`POST /ask`
+```json
+{
+  "message": "What does a yield sign mean?",
+  "history": [
+    { "role": "user", "text": "..." },
+    { "role": "model", "text": "..." }
+  ]
+}
+```
+Response:
+```json
+{ "answer": "..." }
+```
+Errors return `{ "error": "..." }` with status 400 (bad or too-long message),
+503 (busy), 504 (too slow) or 500. The details are printed in the server's
+terminal only.
+
+## Connecting the Flutter app
+
+- **Chrome/desktop:** the app's default `http://localhost:8080` works as-is.
+- **Android emulator:** use `http://10.0.2.2:8080` (the emulator's alias for
+  your computer's localhost). See `lib/services/ai_coach_service.dart` in
+  the Flutter app.
+- **Physical phone:** put both on the same Wi-Fi, start the server with
+  `HOST=0.0.0.0`, and run the app with your computer's LAN IP:
+  `flutter run --dart-define=AI_COACH_URL=http://192.168.1.23:8080`.
+  Anyone on that network can then use the server, so only do this on one you
+  trust.
+
+This server is meant for local development/testing. To make the AI Coach
+work without your computer running, you'd deploy this server somewhere
+reachable and point the app at that URL. Add access control and rate limits
+first: as it stands, anyone who can reach it can use up your Gemini quota.

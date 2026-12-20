@@ -1,6 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Needed in release builds so the AI Coach can reach its server. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="eaststarg1_frontend"
+        android:label="East Star G1"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
