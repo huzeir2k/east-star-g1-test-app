@@ -1,4 +1,4 @@
-package com.example.eaststarg1_frontend
+package ca.eaststardriving.g1
 
 import io.flutter.embedding.android.FlutterActivity
 
