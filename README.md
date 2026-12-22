@@ -130,6 +130,9 @@ Questions are in
 
 ## Before releasing to students
 
+For Google Play, see the [release guide](docs/play-store/README.md). Release builds
+leave out the AI Coach unless `AI_COACH_URL` is set.
+
 - [ ] Have a driving instructor check every question and explanation.
 - [ ] Have fluent speakers check the AI Coach in the languages students use.
 - [ ] Confirm Ontario's terms for reusing the handbook's text and images.

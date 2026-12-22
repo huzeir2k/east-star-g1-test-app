@@ -22,6 +22,7 @@ void main() {
     expect(find.text('Mock G1 Test'), findsOneWidget);
     expect(find.text('Road Signs'), findsOneWidget);
     expect(find.text('Weak questions'), findsNothing);
+    expect(find.textContaining('Not affiliated with'), findsOneWidget);
   });
 
   testWidgets('A mistake can be reviewed, and a retake starts empty',

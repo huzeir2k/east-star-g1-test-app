@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io' show Platform;
 
-import 'package:flutter/foundation.dart' show debugPrint, kIsWeb;
+import 'package:flutter/foundation.dart' show debugPrint, kIsWeb, kReleaseMode;
 import 'package:http/http.dart' as http;
 
 import '../models/chat_message.dart';
@@ -24,6 +24,10 @@ class AiCoachException implements Exception {
 class AiCoachService {
   /// Set with `--dart-define=AI_COACH_URL=http://192.168.1.23:8080`.
   static const String _configuredUrl = String.fromEnvironment('AI_COACH_URL');
+
+  /// Whether to offer the coach. The fallback address below only works during
+  /// development, so a release build needs AI_COACH_URL.
+  static const bool isAvailable = _configuredUrl != '' || !kReleaseMode;
 
   /// Longer than the backend's own 50-second limit, so its error arrives
   /// before we give up.

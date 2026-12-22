@@ -6,6 +6,7 @@ import 'package:flutter/services.dart' show rootBundle;
 
 import '../models/quiz_attempt.dart';
 import '../models/quiz_model.dart';
+import '../services/ai_coach_service.dart';
 import '../services/progress_service.dart';
 import '../theme.dart';
 import 'quiz_screen.dart';
@@ -122,6 +123,8 @@ class _HomeScreenState extends State<HomeScreen> {
               const SizedBox(height: 28),
               practice,
             ],
+            const SizedBox(height: 18),
+            const _Disclaimer(),
           ],
         ),
       ),
@@ -202,16 +205,37 @@ class _Header extends StatelessWidget {
           semanticLabel: 'East Star Driving School',
         ),
         const Spacer(),
-        TextButton.icon(
-          onPressed: () => Navigator.pushNamed(context, '/ai_coach'),
-          icon: const Icon(Icons.chat_bubble_outline, size: 20),
-          label: const Text('AI Coach'),
-          style: TextButton.styleFrom(
-            minimumSize: const Size(48, 48),
-            textStyle: text.titleMedium,
+        if (AiCoachService.isAvailable)
+          TextButton.icon(
+            onPressed: () => Navigator.pushNamed(context, '/ai_coach'),
+            icon: const Icon(Icons.chat_bubble_outline, size: 20),
+            label: const Text('AI Coach'),
+            style: TextButton.styleFrom(
+              minimumSize: const Size(48, 48),
+              textStyle: text.titleMedium,
+            ),
           ),
-        ),
       ],
+    );
+  }
+}
+
+/// Google Play requires apps with government information to say where it comes
+/// from and that they don't represent the government.
+class _Disclaimer extends StatelessWidget {
+  const _Disclaimer();
+
+  @override
+  Widget build(BuildContext context) {
+    return SelectableText(
+      'A study aid from East Star Driving School. Not affiliated with, or '
+      'endorsed by, the Government of Ontario or DriveTest. Based on the '
+      "Official MTO Driver's Handbook: "
+      'ontario.ca/document/official-mto-drivers-handbook',
+      style: Theme.of(context)
+          .textTheme
+          .bodyMedium
+          ?.copyWith(fontSize: 13, color: AppColors.muted),
     );
   }
 }

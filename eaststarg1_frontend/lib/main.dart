@@ -6,6 +6,7 @@ import './views/register_page.dart';
 import './views/manual_signin_screen.dart';
 import './views/home_screen.dart';
 import './views/ai_coach_screen.dart';
+import './services/ai_coach_service.dart';
 
 void main() {
   runApp(MyApp());
@@ -27,7 +28,8 @@ class MyApp extends StatelessWidget {
         '/register': (context) => RegistrationForm(),
         '/manual_signin': (context) => const ManualSignInScreen(),
         '/home': (context) => const HomeScreen(),
-        '/ai_coach': (context) => const AiCoachScreen(),
+        if (AiCoachService.isAvailable)
+          '/ai_coach': (context) => const AiCoachScreen(),
       },
     );
   }
