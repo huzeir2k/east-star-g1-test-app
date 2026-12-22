@@ -79,6 +79,10 @@ Release builds leave the coach out unless you pass its address:
 flutter build appbundle --release --dart-define=AI_COACH_URL=https://your-server
 ```
 
+It also needs the internet permission, which release builds don't have: add it
+to `android/app/src/main/AndroidManifest.xml`.
+
 Before doing that, host the server over HTTPS with access control and rate
-limits, add a way to report answers inside the app, and update the privacy
+limits, limit request and history sizes, restrict which websites can call it,
+add a way to report answers inside the app, and update the privacy
 policy and the Data safety form: messages go to the server and to Google Gemini.

@@ -44,7 +44,7 @@ The layout adapts to phones and computers. On a computer, students can press
 |---|---|
 | [`eaststarg1_frontend/`](eaststarg1_frontend/) | The Flutter app. Everything except the AI Coach works without a server. |
 | [`ai_coach_backend/`](ai_coach_backend/) | A small Dart server for the AI Coach. It keeps the Gemini API key out of the app. |
-| `mto-drivers-handbook.pdf` | The handbook that the questions, sign images and AI Coach are based on. |
+| `docs/mto-drivers-handbook.pdf` | The handbook that the questions, sign images and AI Coach are based on. |
 
 When a student asks the coach something:
 
