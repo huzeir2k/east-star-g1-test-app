@@ -7,393 +7,423 @@
       "questions": [
         {
           "id": 1,
-          "question": "What must you do at this sign?",
+          "question": "You pull up to this sign and see no other traffic. What does the law expect?",
           "image": "lib/assets/images/signs/stop.png",
           "options": [
-            "Come to a complete stop, then proceed when it is safe",
-            "Slow down and proceed if no traffic is coming",
-            "Stop only if pedestrians are present",
-            "Yield to traffic and keep moving"
+            "Ease through at walking speed",
+            "Stop only when another car is in view",
+            "Bring the car to a full stop, then go once it is safe",
+            "Tap the brakes and keep rolling"
           ],
-          "correct_option": 0,
-          "explanation": "Come to a complete stop at the stop line, crosswalk or edge of the sidewalk, and enter the intersection only when the way is clear."
+          "correct_option": 2,
+          "explanation": "An empty road does not cancel a stop sign. The wheels must stop turning before you check and go.",
+          "source": "Highway Traffic Act, s. 136"
         },
         {
           "id": 2,
-          "question": "What does this sign require you to do?",
+          "question": "How should you handle an intersection marked with this sign?",
           "image": "lib/assets/images/signs/yield.png",
           "options": [
-            "Speed up to merge ahead of other traffic",
-            "Slow down or stop if necessary and yield the right-of-way to traffic in the intersection",
-            "Stop only at night",
-            "Sound your horn before proceeding"
+            "Give way, and stop if that is what it takes",
+            "Always stop for three seconds",
+            "Carry on, because others must wait for you",
+            "Sound the horn and continue"
           ],
-          "correct_option": 1,
-          "explanation": "A yield sign means you must let traffic in the intersection or close to it go first. Stop if necessary and go only when the way is clear."
+          "correct_option": 0,
+          "explanation": "Yield means the other traffic has priority. You only need to stop when going ahead would cut someone off.",
+          "source": "Highway Traffic Act, s. 138"
         },
         {
           "id": 3,
-          "question": "What does this sign warn you about?",
+          "question": "This X-shaped sign stands beside the road. What is there?",
           "image": "lib/assets/images/signs/railway_crossing.png",
           "options": [
-            "A school zone ahead",
-            "A railway crossing — slow down, look both ways for trains, and be prepared to stop",
-            "A pedestrian crossover",
-            "A sharp curve ahead"
+            "A closed road",
+            "A hospital entrance",
+            "A four-way stop",
+            "Railway tracks that cross the road"
           ],
-          "correct_option": 1,
-          "explanation": "The X-shaped sign marks railway tracks crossing the road. Slow down, look both ways for trains and be prepared to stop."
+          "correct_option": 3,
+          "explanation": "The white X with a red border is placed right at a railway crossing. Check the tracks both ways and be ready to stop.",
+          "source": "Highway Traffic Act, s. 163; Instructor to confirm"
         },
         {
           "id": 4,
-          "question": "What does this sign mean?",
+          "question": "You are about to turn onto a road and notice this sign facing you. What should you do?",
           "image": "lib/assets/images/signs/do_not_enter.png",
           "options": [
-            "Do not enter this road",
-            "No parking at any time",
-            "One-way traffic only",
-            "Road closed for construction"
+            "Turn in slowly with hazard lights on",
+            "Choose another route, as you may not drive in there",
+            "Enter only if you are making a delivery",
+            "Wait for a green light, then enter"
           ],
-          "correct_option": 0,
-          "explanation": "This regulatory sign means do not enter this road."
+          "correct_option": 1,
+          "explanation": "The red disc with a white bar closes that entrance to you. It is common at highway exit ramps and one-way streets, where entering could mean meeting traffic head-on.",
+          "source": "Reg. 615 (Signs)"
         },
         {
           "id": 5,
-          "question": "What does this sign tell you?",
+          "question": "What does this sign say about the street?",
           "image": "lib/assets/images/signs/one_way.png",
           "options": [
-            "Traffic may travel in one direction only",
-            "You must turn in the direction shown",
-            "Lanes merge ahead",
-            "Speed limit changes ahead"
+            "The street ends to the right",
+            "A right turn is mandatory for trucks",
+            "All traffic moves the way the arrow points",
+            "Parking is on the right side"
           ],
-          "correct_option": 0,
-          "explanation": "The one-way sign means traffic may travel only in the direction of the arrow."
+          "correct_option": 2,
+          "explanation": "It marks a one-way street. Driving against the arrow puts you face to face with oncoming traffic.",
+          "source": "Highway Traffic Act, s. 153; Reg. 615 (Signs)"
         },
         {
           "id": 6,
-          "question": "What does this sign mean?",
+          "question": "You are travelling at 80 km/h and pass this sign. What is coming up?",
           "image": "lib/assets/images/signs/speed_limit_changes.png",
           "options": [
-            "The posted speed limit on this stretch of road is about to change",
-            "You must stop and check your speedometer",
-            "No further speed limit signs will be posted",
-            "The road is ending"
+            "A new speed limit of 50 km/h",
+            "Highway exit number 50",
+            "A town 50 kilometres away",
+            "A minimum speed of 50 km/h"
           ],
           "correct_option": 0,
-          "explanation": "The arrow above the number means the speed limit changes ahead."
+          "explanation": "The arrow means 'ahead'. Start slowing now so that you are already at 50 km/h when the new limit begins.",
+          "source": "Reg. 615 (Signs)"
         },
         {
           "id": 7,
-          "question": "What does this sign mean?",
+          "question": "A slow car is in front of you where this sign is posted. What are your options?",
           "image": "lib/assets/images/signs/do_not_pass.png",
           "options": [
-            "Do not pass on this road",
-            "No vehicles allowed on this road",
-            "Slow moving vehicles only",
-            "Vehicles must pull over here"
+            "Overtake if the way looks clear",
+            "Overtake after sounding the horn",
+            "Overtake on the right shoulder",
+            "Stay behind it until passing is permitted again"
           ],
-          "correct_option": 0,
-          "explanation": "A red circle with a line through it means the activity shown is not allowed. Here, that is passing."
+          "correct_option": 3,
+          "explanation": "Two cars under a red slash means overtaking is banned on this stretch, however slow the vehicle ahead is.",
+          "source": "Reg. 615 (Signs)"
         },
         {
           "id": 8,
-          "question": "What does this sign mean on a multi-lane road?",
+          "question": "Who is this sign speaking to on a road with several lanes?",
           "image": "lib/assets/images/signs/slower_traffic_keep_right.png",
           "options": [
-            "Slow traffic on multi-lane roads must keep right",
-            "Slow traffic must use the left lane",
-            "Slow vehicles must exit at the next ramp",
-            "Slow traffic is prohibited on this road"
+            "Drivers who want to pass",
+            "Drivers moving slower than the traffic around them",
+            "Only drivers of large trucks",
+            "Drivers about to turn left"
           ],
-          "correct_option": 0,
-          "explanation": "Slow traffic on multi-lane roads must keep right."
+          "correct_option": 1,
+          "explanation": "If others are catching up to you, use the right lane and leave the left lanes free for passing.",
+          "source": "Highway Traffic Act, s. 147"
         },
         {
           "id": 9,
-          "question": "What should you do when you see these signs?",
+          "question": "You see these two signs, and someone is stepping onto the road. What must you do?",
           "image": "lib/assets/images/signs/pedestrian_crossover.png",
           "options": [
-            "Speed up before pedestrians can step onto the road",
-            "Be prepared to stop and yield the right-of-way to pedestrians",
-            "Only slow down if a crossing guard is present",
-            "Sound your horn to warn pedestrians"
+            "Steer around the person",
+            "Flash your lights so the person hurries",
+            "Stop, and wait until the person is off the road",
+            "Keep going if you are already close"
           ],
-          "correct_option": 1,
-          "explanation": "They mark a pedestrian crossover. Be prepared to stop and yield the right-of-way to pedestrians."
+          "correct_option": 2,
+          "explanation": "This is a pedestrian crossover. Drivers must stop for anyone crossing and may not move until that person has left the roadway. Passing another vehicle within 30 metres of it is also banned.",
+          "source": "Highway Traffic Act, s. 140"
         },
         {
           "id": 10,
-          "question": "What does this sign above a lane indicate?",
+          "question": "You are driving alone in a gasoline car. What does this sign mean for you?",
           "image": "lib/assets/images/signs/hov_lane.png",
           "options": [
-            "A High-Occupancy Vehicle (HOV) lane, reserved for buses or vehicles with a minimum number of people",
-            "A lane reserved for emergency vehicles",
-            "A lane for bicycles only",
-            "A lane for oversized trucks only"
+            "You may use the lane if you drive slowly",
+            "The lane is not for you: it is for buses and vehicles carrying enough people",
+            "The lane is open to everyone after dark",
+            "The lane is for turning only"
           ],
-          "correct_option": 0,
-          "explanation": "Only public vehicles such as buses, or passenger vehicles carrying the specified minimum number of passengers, may use an HOV lane."
+          "correct_option": 1,
+          "explanation": "The diamond marks a high-occupancy vehicle (HOV) lane. The number tells you how many people, driver included, must be on board.",
+          "source": "Highway Traffic Act, s. 154.1; Reg. 615 (Signs)"
         },
         {
           "id": 11,
-          "question": "What does this sign warn of?",
+          "question": "Two lines squeeze toward each other on this sign. What should you be ready for?",
           "image": "lib/assets/images/signs/narrow_bridge.png",
           "options": [
-            "The bridge ahead is narrower than the road, so proceed with caution",
-            "The bridge is closed",
-            "You must stop before the bridge",
-            "Only one lane is open on the bridge, in the opposite direction"
+            "A bridge with less room than the road leading to it",
+            "A tunnel with a low roof",
+            "A road that splits in two",
+            "A weigh station"
           ],
           "correct_option": 0,
-          "explanation": "This sign warns of a narrow bridge ahead."
+          "explanation": "There will be less space beside you on the bridge. Slow down, hold your lane and watch oncoming vehicles.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 12,
-          "question": "What does this sign mean?",
+          "question": "What kind of road does this sign prepare you for?",
           "image": "lib/assets/images/signs/winding_road.png",
           "options": [
-            "The road ahead has a winding section, with a series of curves",
-            "You are approaching a roundabout",
-            "There is a fork in the road ahead",
-            "The road ahead is closed for repairs"
+            "A road under repair",
+            "A road with a hidden driveway",
+            "One with several bends, one after another",
+            "One with a single sharp turn"
           ],
-          "correct_option": 0,
-          "explanation": "The winding arrow warns of a winding road ahead."
+          "correct_option": 2,
+          "explanation": "The wavy arrow stands for a run of curves. Set a lower speed before the first bend, not in the middle of it.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 13,
-          "question": "What does this sign indicate?",
+          "question": "Another road is about to join yours from the right. Who has to make the merge work?",
           "image": "lib/assets/images/signs/merge.png",
           "options": [
-            "Two roads merge ahead and both sets of drivers are equally responsible for merging smoothly and safely",
-            "Only vehicles from the right-hand road have the right-of-way to merge",
-            "You must stop before merging",
-            "You are entering a one-way street"
+            "Only the drivers joining",
+            "Only the drivers already on the main road",
+            "Whoever is in the larger vehicle",
+            "Drivers on both roads"
           ],
-          "correct_option": 0,
-          "explanation": "Two roads going in the same direction are about to join into one. Drivers on both roads are equally responsible for merging smoothly and safely."
+          "correct_option": 3,
+          "explanation": "Merging is shared work. Joining drivers match the traffic speed, and drivers already there adjust to leave a gap.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 14,
-          "question": "What does this sign mean?",
+          "question": "You are in the far right lane when you pass this sign. What should you plan to do?",
           "image": "lib/assets/images/signs/right_lane_ends.png",
           "options": [
-            "If you are in the right-hand lane, you must merge safely with traffic in the lane to the left",
-            "The right lane is reserved for buses only",
-            "You must exit the highway immediately",
-            "The right lane is closed for the entire route"
+            "Speed up and stay in the lane",
+            "Move left when there is a safe gap",
+            "Pull onto the shoulder and wait",
+            "Take the next exit"
           ],
-          "correct_option": 0,
-          "explanation": "The right lane ends ahead. Drivers in it must merge safely with traffic in the lane to the left."
+          "correct_option": 1,
+          "explanation": "Your lane is about to run out. Signal, check your mirror and blind spot, and move over early.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 15,
-          "question": "What does this sign warn you to do?",
+          "question": "It has started to rain and you pass this sign. What is the sensible response?",
           "image": "lib/assets/images/signs/slippery_when_wet.png",
           "options": [
-            "Slow down and drive with extra caution, especially in wet weather",
-            "Avoid driving at night",
-            "Only use this road in the summer",
-            "Stop immediately if it starts raining"
+            "Brake hard to test the grip",
+            "Switch to high beams",
+            "Drive in the centre of the road",
+            "Slow down and steer and brake gently"
           ],
-          "correct_option": 0,
-          "explanation": "The pavement is slippery when wet. Slow down and drive with caution."
+          "correct_option": 3,
+          "explanation": "This surface loses grip when wet. Sudden braking or steering is what starts a skid.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 16,
-          "question": "What does this sign warn you about?",
+          "question": "What should you watch for after passing this sign, above all at dawn and dusk?",
           "image": "lib/assets/images/signs/deer_crossing.png",
           "options": [
-            "Deer regularly cross this road, so you should be alert for animals",
-            "This is a game reserve with no public access",
-            "Hunting is permitted nearby",
-            "The speed limit is reduced for wildlife protection at all times"
+            "Deer running onto the road",
+            "Farm vehicles",
+            "Horse riders",
+            "A zoo entrance"
           ],
           "correct_option": 0,
-          "explanation": "Deer regularly cross this road; be alert for animals."
+          "explanation": "The sign marks a place where deer often cross. If you see one, expect more behind it.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 17,
-          "question": "What does this sign warn you about?",
+          "question": "The road ahead matches this sign. How can you keep your speed under control?",
           "image": "lib/assets/images/signs/steep_hill.png",
           "options": [
-            "A steep hill is ahead and you may need to use a lower gear",
-            "The road ahead is closed to trucks",
-            "There is a speed bump ahead",
-            "The road surface changes to gravel"
+            "Shift to neutral and coast",
+            "Turn the engine off to save fuel",
+            "Choose a lower gear before you start down",
+            "Ride the brakes the whole way"
           ],
-          "correct_option": 0,
-          "explanation": "There is a steep hill ahead. You may need to use a lower gear."
+          "correct_option": 2,
+          "explanation": "On a long, steep descent a lower gear lets the engine hold the car back, so the brakes do not overheat.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 18,
-          "question": "What does this sign tell drivers to do?",
+          "question": "What is this sign asking of drivers?",
           "image": "lib/assets/images/signs/share_the_road.png",
           "options": [
-            "Provide safe space for cyclists and exercise extra caution on this section of road",
-            "Give cyclists priority at all intersections regardless of signals",
-            "Avoid driving on roads with bike lanes",
-            "Yield only to cyclists wearing high-visibility gear"
+            "To pass cyclists as quickly as possible",
+            "To leave cyclists enough room and drive with extra care",
+            "To stay off this road when bicycles are present",
+            "To let cyclists ride only on the sidewalk"
           ],
-          "correct_option": 0,
-          "explanation": "The share the road sign tells motorists to provide safe space for cyclists and other vehicles, and to use extra caution on the road ahead."
+          "correct_option": 1,
+          "explanation": "The lane is used by both cars and bicycles. If there is no room to leave one metre, wait behind the cyclist.",
+          "source": "Highway Traffic Act, s. 148 (6.1); Instructor to confirm"
         },
         {
           "id": 19,
-          "question": "What does this sign warn of?",
+          "question": "What is ahead when you see three arrows chasing each other in a circle?",
           "image": "lib/assets/images/signs/roundabout_ahead.png",
           "options": [
-            "Roundabout ahead — reduce speed; arrows show the direction of travel within it",
-            "One-way traffic circle for buses only",
-            "U-turn permitted ahead",
-            "Speed limit zone for cyclists"
+            "A roundabout",
+            "A recycling depot",
+            "A place to make a U-turn",
+            "A detour that returns to this point"
           ],
           "correct_option": 0,
-          "explanation": "There is a roundabout ahead. Reduce speed. The arrows show that traffic moves counter-clockwise."
+          "explanation": "Slow down, look left and give way to vehicles already going around. Traffic circulates counter-clockwise.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 20,
-          "question": "What does this sign require?",
+          "question": "A school bus with flashing red lights is stopped where you see this sign. What must you do?",
           "image": "lib/assets/images/signs/stop_for_school_bus.png",
           "options": [
-            "Stop for a school bus when its red signal lights are flashing",
-            "Slow down, but continue past the bus if no children are visible",
-            "Stop only if you are directly behind the bus",
-            "Pass the bus carefully on the left"
+            "Pass slowly with a wide gap",
+            "Stop, and wait until the lights go off or the bus moves",
+            "Stop briefly, then drive past",
+            "Continue if you are on the opposite side of an undivided road"
           ],
-          "correct_option": 0,
-          "explanation": "You must stop for a school bus whose red signal lights are flashing, whether you are behind it or facing it. On a road with a median strip, only vehicles coming from behind must stop."
+          "correct_option": 1,
+          "explanation": "On an undivided road, traffic in both directions must stop. Only oncoming traffic on a road divided by a median is exempt.",
+          "source": "Highway Traffic Act, s. 175"
         },
         {
           "id": 39,
-          "question": "What does this five-sided sign mean?",
+          "question": "Which area are you entering when you pass this five-sided sign?",
           "image": "lib/assets/images/signs/school_zone.png",
           "options": [
-            "Playground closed ahead",
-            "You are coming to a school zone: slow down and watch for children",
-            "Pedestrians are not allowed on this road",
-            "School buses only"
+            "A provincial park",
+            "A hospital zone",
+            "A bus terminal",
+            "A school zone"
           ],
-          "correct_option": 1,
-          "explanation": "The five-sided sign warns that you are coming to a school zone. Slow down, drive with extra caution and watch for children."
+          "correct_option": 3,
+          "explanation": "This shape is kept for school areas. Reduce speed and expect children to step out without looking.",
+          "source": "Reg. 615 (Signs)"
         },
         {
           "id": 40,
-          "question": "What does this sign mean?",
+          "question": "You have missed your street and see this sign at the next corner. What is not allowed?",
           "image": "lib/assets/images/signs/no_u_turn.png",
           "options": [
-            "No left turn",
-            "Winding road ahead",
-            "No U-turns",
-            "Road closed ahead"
+            "Turning right",
+            "Going straight ahead",
+            "Turning around to head back the way you came",
+            "Stopping for a red light"
           ],
           "correct_option": 2,
-          "explanation": "This sign means you must not turn to go in the opposite direction (U-turn)."
+          "explanation": "U-turns are banned here. Go on and find a safe place to turn around, or go around the block.",
+          "source": "Highway Traffic Act, s. 143; Reg. 615 (Signs)"
         },
         {
           "id": 41,
-          "question": "What does this sign mean at an intersection with traffic lights?",
+          "question": "The light is red and you want to turn right, but this sign is posted. What do you do?",
           "image": "lib/assets/images/signs/no_right_on_red.png",
           "options": [
-            "Do not turn right when facing a red light",
-            "Right turns are never allowed",
-            "You may turn right on red without stopping",
-            "The traffic light is out of order"
+            "Wait for the green light",
+            "Stop fully, then turn if it is clear",
+            "Turn without stopping",
+            "Turn only if no police are present"
           ],
           "correct_option": 0,
-          "explanation": "You normally may turn right on a red light after a complete stop, but this sign prohibits it."
+          "explanation": "Ontario normally lets you turn right on red after stopping. This sign takes that permission away at this corner.",
+          "source": "Highway Traffic Act, s. 144 (19); Reg. 615 (Signs)"
         },
         {
           "id": 42,
-          "question": "What does this sign above or on a lane mean?",
+          "question": "Two curved arrows point in opposite directions above the centre lane. How is that lane used?",
           "image": "lib/assets/images/signs/two_way_left_turn.png",
           "options": [
-            "Two-way traffic with no turns allowed",
-            "The lane is for U-turns only",
-            "The lanes cross over ahead",
-            "The lane is only for two-way left turns"
+            "For overtaking in both directions",
+            "For parking outside rush hour",
+            "For buses only",
+            "By drivers from either direction who are turning left"
           ],
           "correct_option": 3,
-          "explanation": "Traffic from both directions uses this lane, and only for making left turns."
+          "explanation": "Vehicles going both ways share this lane to wait for a left turn. Look for someone coming toward you before you move into it.",
+          "source": "Highway Traffic Act, s. 154; Instructor to confirm"
         },
         {
           "id": 43,
-          "question": "What does this sign mean?",
+          "question": "What does this sign give you time to do?",
           "image": "lib/assets/images/signs/stop_sign_ahead.png",
           "options": [
-            "Stop right here",
-            "Stop sign ahead: slow down",
-            "No stopping ahead",
-            "Traffic lights ahead"
+            "Find a parking space",
+            "Get ready to stop at a stop sign further on",
+            "Move into the left lane",
+            "Turn on your headlights"
           ],
           "correct_option": 1,
-          "explanation": "This warning sign tells you a stop sign is ahead, so slow down."
+          "explanation": "It is a warning, not the stop sign itself. It is used where a hill or curve hides the real one, so start slowing now.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 44,
-          "question": "What does this sign mean?",
+          "question": "You are on a road with a barrier down the middle and pass this sign. What will change?",
           "image": "lib/assets/images/signs/divided_highway_ends.png",
           "options": [
-            "A divided highway begins ahead",
-            "Two lanes merge into one",
-            "A divided highway ends ahead: keep to the right",
-            "A traffic island may be passed on either side"
+            "The road will become one-way",
+            "Your lane will be closed",
+            "The barrier will end and oncoming traffic will be beside you",
+            "A second barrier will begin"
           ],
           "correct_option": 2,
-          "explanation": "The divided highway ends, so traffic travels in both directions on the same road ahead. Keep to the right-hand road."
+          "explanation": "The divided section is finishing. Keep right, because only paint will separate you from oncoming vehicles.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 45,
-          "question": "What does this sign warn you about?",
+          "question": "What is this yellow diamond telling you to prepare for?",
           "image": "lib/assets/images/signs/railway_ahead.png",
           "options": [
-            "A railway crossing ahead",
-            "A four-way stop ahead",
-            "A hospital ahead",
-            "A bridge with a rough surface"
+            "Railway tracks further along the road",
+            "A ladder across the road",
+            "A fence beside the road",
+            "A stretch of rough gravel"
           ],
           "correct_option": 0,
-          "explanation": "A railway crossing is ahead, so be alert for trains. The sign also shows the angle at which the tracks cross the road."
+          "explanation": "The sign is placed before the crossing so you can slow down, look and listen for a train.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 46,
-          "question": "What does this sign warn you about?",
+          "question": "Why would this sign be placed just before a curve or the top of a hill?",
           "image": "lib/assets/images/signs/hidden_school_bus_stop.png",
           "options": [
-            "A bus terminal ahead",
-            "A lane for buses only",
-            "A crosswalk with a crossing guard",
-            "A hidden school bus stop ahead"
+            "Buses may use the shoulder there",
+            "A bus garage is nearby",
+            "Buses must turn around there",
+            "A school bus may be stopped where you cannot see it yet"
           ],
           "correct_option": 3,
-          "explanation": "You are coming to a hidden school bus stop. Slow down and watch for children and for a school bus with flashing red lights."
+          "explanation": "You could come upon a stopped bus with very little warning. Slow down so that you can stop in time for flashing red lights.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 47,
-          "question": "What are signs like this used for?",
+          "question": "Several of these signs stand in a row along the outside of a bend. What are they for?",
           "image": "lib/assets/images/signs/chevron.png",
           "options": [
-            "To mark a one-way street",
-            "To guide drivers around sharp curves in the road",
-            "To show the exit lane",
-            "To direct traffic around construction"
+            "Showing the way to a rest stop",
+            "Showing how sharply the road turns",
+            "Marking a passing lane",
+            "Marking the end of the road"
           ],
           "correct_option": 1,
-          "explanation": "Chevron (arrowhead) signs are posted in groups to guide drivers around sharp curves."
+          "explanation": "The row of arrowheads traces the bend, which helps most at night. The closer together they are, the tighter the curve usually is.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 48,
-          "question": "What does this sign mean?",
+          "question": "You want to pull over for a few seconds to let a friend out, but you are between two of these signs. May you?",
           "image": "lib/assets/images/signs/no_stopping.png",
           "options": [
-            "You may stop only to load or unload passengers",
-            "You may stop for up to five minutes",
-            "You may not stop between the signs, even for a moment",
-            "Stop signs ahead have been removed"
+            "Yes, if the engine keeps running",
+            "Yes, for less than a minute",
+            "No, stopping is not allowed there at all",
+            "Only with your hazard lights on"
           ],
           "correct_option": 2,
-          "explanation": "You may not stop your vehicle in the area between the signs, even for a moment."
+          "explanation": "No stopping is the strictest of the curb rules. Even dropping someone off is not permitted. The arrows show where the zone runs.",
+          "source": "Reg. 615 (Signs)"
         }
       ]
     },
@@ -404,530 +434,570 @@
       "questions": [
         {
           "id": 21,
-          "question": "Where there are no speed limit signs posted, what is the maximum speed limit in cities, towns and villages in Ontario?",
+          "question": "You are driving through a town and have not seen a speed sign. What limit applies?",
           "image": null,
           "options": [
-            "40 km/h",
+            "30 km/h",
             "50 km/h",
-            "60 km/h",
-            "80 km/h"
+            "70 km/h",
+            "90 km/h"
           ],
           "correct_option": 1,
-          "explanation": "Where there are no posted limits, the maximum speed is 50 km/h in cities, towns and villages."
+          "explanation": "The default limit in built-up areas is 50 km/h. Municipalities may post lower limits, so keep looking for signs.",
+          "source": "Highway Traffic Act, s. 128"
         },
         {
           "id": 22,
-          "question": "Where there are no speed limit signs posted outside of cities, towns and villages, the maximum speed limit is:",
+          "question": "You are on a country road outside any town, and no limit is posted. What is the fastest you may go?",
           "image": null,
           "options": [
             "60 km/h",
-            "70 km/h",
+            "90 km/h",
             "80 km/h",
             "100 km/h"
           ],
           "correct_option": 2,
-          "explanation": "Where there are no posted limits, the maximum speed outside cities, towns and villages is 80 km/h."
+          "explanation": "Outside built-up areas the default limit is 80 km/h. Snow, fog or darkness can make that too fast.",
+          "source": "Highway Traffic Act, s. 128"
         },
         {
           "id": 23,
-          "question": "What is the minimum safe following distance behind another vehicle under ideal driving conditions, according to the two-second rule?",
+          "question": "The car ahead passes a pole. In good weather, how soon after should you reach the same pole, at the earliest?",
           "image": null,
           "options": [
-            "One second",
-            "Two seconds",
-            "Four seconds",
-            "Ten seconds"
+            "After half a second",
+            "After one second",
+            "It does not matter below 50 km/h",
+            "After two seconds"
           ],
-          "correct_option": 1,
-          "explanation": "The two-second rule gives a minimum distance for ideal conditions. Leave more space in bad weather, or behind motorcycles and large trucks."
+          "correct_option": 3,
+          "explanation": "Two seconds is the least you need on a dry, clear day. Add more in rain or snow, in the dark, or behind large vehicles.",
+          "source": "Highway Traffic Act, s. 158; Instructor to confirm"
         },
         {
           "id": 24,
-          "question": "At an uncontrolled intersection (no signs or lights), if two vehicles arrive at the same time, who has the right-of-way?",
+          "question": "Two cars reach a crossing at the same moment. It has no signs and no lights. Who goes first?",
           "image": null,
           "options": [
-            "The vehicle travelling fastest",
-            "The vehicle approaching from the right",
-            "The vehicle approaching from the left",
-            "Whichever vehicle is larger"
+            "The car on the right",
+            "The car on the left",
+            "The car going straight",
+            "The car on the wider street"
           ],
-          "correct_option": 1,
-          "explanation": "When two vehicles reach an intersection without signs or lights at the same time, the one approaching from the right has the right-of-way."
+          "correct_option": 0,
+          "explanation": "When arrival is a tie, the driver on the left gives way to the vehicle on the right.",
+          "source": "Highway Traffic Act, s. 135 (3)"
         },
         {
           "id": 25,
-          "question": "At an intersection with stop signs at all corners, if two vehicles come to a complete stop at the same time, who must yield?",
+          "question": "At an all-way stop, you and a driver to your right stop at exactly the same time. What do you do?",
           "image": null,
           "options": [
-            "The vehicle on the left must yield to the vehicle on the right",
-            "The vehicle on the right must yield to the vehicle on the left",
-            "Both must wait for a third vehicle to arrive",
-            "Whichever vehicle signals first"
+            "Go, because you are on the left",
+            "Go together, slowly",
+            "Let the other driver go first",
+            "Wait for a third car to decide the order"
           ],
-          "correct_option": 0,
-          "explanation": "At an all-way stop, the first vehicle to stop goes first. If two stop at the same time, the one on the left yields to the one on the right."
+          "correct_option": 2,
+          "explanation": "Whoever stops first goes first. In a tie, priority goes to the vehicle on the right.",
+          "source": "Highway Traffic Act, s. 135; Instructor to confirm"
         },
         {
           "id": 26,
-          "question": "Does signalling a turn or lane change give you the right-of-way?",
+          "question": "Your turn signal has been flashing for several seconds. What right does that give you?",
           "image": null,
           "options": [
-            "Yes, once you have signalled for three seconds",
-            "Yes, but only on multi-lane roads",
-            "No, you must still make sure the way is clear",
-            "Only if other drivers slow down"
+            "The right to change lanes at once",
+            "None: you still have to wait until the move is safe",
+            "The right to make others slow down",
+            "Priority over cyclists"
           ],
-          "correct_option": 2,
-          "explanation": "Signalling does not give you the right-of-way. You must make sure the way is clear."
+          "correct_option": 1,
+          "explanation": "A signal tells others what you hope to do. It does not make space for you, so check mirrors and blind spot first.",
+          "source": "Highway Traffic Act, s. 142"
         },
         {
           "id": 27,
-          "question": "In Ontario, who is responsible for ensuring all passengers under 16 years of age are properly buckled in a seatbelt, child car seat or booster seat?",
+          "question": "Your 14-year-old cousin rides with you and has no seat belt on. Who can be charged?",
           "image": null,
           "options": [
-            "The driver",
-            "Only the parents, even if not in the vehicle",
-            "Each passenger individually, regardless of age",
-            "No one; it's the passenger's own responsibility once seated"
+            "You, as the driver",
+            "Your cousin",
+            "Your cousin's parents",
+            "Nobody, if the trip is short"
           ],
           "correct_option": 0,
-          "explanation": "Drivers may be fined and receive demerit points if passengers under 16 are not properly buckled in."
+          "explanation": "The driver answers for every passenger younger than 16. Check that all belts are fastened before you pull away.",
+          "source": "Highway Traffic Act, s. 106"
         },
         {
           "id": 28,
-          "question": "What is the legal blood alcohol concentration (BAC) limit for novice drivers (G1 and G2 licence holders) in Ontario?",
+          "question": "How much alcohol may a G1 or G2 driver have in their blood while driving?",
           "image": null,
           "options": [
-            "0.08",
-            "0.05",
-            "Zero (0.00)",
-            "0.04"
+            "Up to 0.02",
+            "Up to 0.05",
+            "Up to 0.08",
+            "None at all"
           ],
-          "correct_option": 2,
-          "explanation": "G1 and G2 drivers must have a blood-alcohol level of zero."
+          "correct_option": 3,
+          "explanation": "Novice drivers must be at zero. The same is true for any driver aged 21 or under, whatever their licence class.",
+          "source": "Highway Traffic Act, s. 44.1"
         },
         {
           "id": 29,
-          "question": "Drivers who register a blood-alcohol concentration in the 'warn range' are in what range?",
+          "question": "A fully licensed driver blows 0.06 at a roadside check. What is this result called?",
           "image": null,
           "options": [
-            ".02 to .04",
-            ".05 to .08",
-            ".08 to .10",
-            ".10 to .15"
+            "A clear pass",
+            "The warn range",
+            "The novice range",
+            "An equipment error"
           ],
           "correct_option": 1,
-          "explanation": "The warn range is .05 to .08. Being caught in it brings an immediate roadside licence suspension."
+          "explanation": "The warn range starts at 0.05 and runs to just under 0.08. The licence is suspended on the spot, starting at three days for a first time.",
+          "source": "Highway Traffic Act, s. 48"
         },
         {
           "id": 30,
-          "question": "You must obey the school bus stopping law (stopping for flashing red lights):",
+          "question": "A school bus is stopped with red lights flashing. When may you keep driving toward it?",
           "image": null,
           "options": [
-            "Only on roads with a speed limit under 60 km/h",
-            "Only during school hours on weekdays",
-            "On any road, no matter how many lanes or what the speed limit, unless you are approaching from the front on a road with a median",
-            "Only if you are the vehicle directly behind the bus"
+            "When you are on the other side of a raised median",
+            "When the road has four lanes",
+            "When it is outside school hours",
+            "When no children are in sight"
           ],
-          "correct_option": 2,
-          "explanation": "The school bus law applies on any road, whatever the number of lanes or speed limit, and at any time of day. On a road with a median strip, only vehicles coming from behind must stop."
+          "correct_option": 0,
+          "explanation": "A median is the only exception, and only for traffic coming from the front. The number of lanes, the time and the speed limit make no difference.",
+          "source": "Highway Traffic Act, s. 175 (11), (12)"
         },
         {
           "id": 49,
-          "question": "During which hours must a Class G1 driver not drive?",
+          "question": "During which part of the night is a G1 driver not allowed on the road?",
           "image": null,
           "options": [
-            "Between 9 p.m. and 6 a.m.",
-            "Between midnight and 5 a.m.",
-            "Between 10 p.m. and midnight",
-            "There is no time restriction"
+            "From 9 p.m. to midnight",
+            "From 10 p.m. to 6 a.m.",
+            "From midnight to 5 a.m.",
+            "From 1 a.m. to 4 a.m."
           ],
-          "correct_option": 1,
-          "explanation": "Level One (G1) drivers must not drive between midnight and 5 a.m."
+          "correct_option": 2,
+          "explanation": "G1 holders may not drive in those five hours, even with an experienced driver beside them.",
+          "source": "O. Reg. 340/94, s. 5"
         },
         {
           "id": 50,
-          "question": "How much driving experience must the driver accompanying a G1 driver have?",
+          "question": "Your older sister wants to be your accompanying driver. For how long must she have been licensed?",
           "image": null,
           "options": [
-            "At least one year",
-            "At least two years",
-            "At least three years",
-            "At least four years"
+            "One year or more",
+            "Four years or more",
+            "Two years or more",
+            "Six months or more"
           ],
-          "correct_option": 3,
-          "explanation": "The accompanying driver needs a valid Class G (or higher) licence and at least four years of driving experience."
+          "correct_option": 1,
+          "explanation": "The accompanying driver needs a full Class G licence, or higher, and at least four years as a licensed driver.",
+          "source": "O. Reg. 340/94, s. 5"
         },
         {
           "id": 51,
-          "question": "The blood-alcohol level of the driver accompanying a G1 driver must be:",
+          "question": "Your accompanying driver had a drink at dinner. What blood-alcohol level must they stay under?",
           "image": null,
           "options": [
-            "Less than .05",
-            "Less than .08",
-            "Less than .10",
-            "There is no limit for passengers"
+            "0.10",
+            "0.08",
+            "0.02",
+            "0.05"
           ],
-          "correct_option": 0,
-          "explanation": "An accompanying driver must have a blood-alcohol level of less than .05."
+          "correct_option": 3,
+          "explanation": "They may have to take over or guide you, so their level must be below 0.05. Yours, as a G1 driver, must be zero.",
+          "source": "O. Reg. 340/94, s. 5"
         },
         {
           "id": 52,
-          "question": "Who may sit in the front passenger seat while a G1 driver is driving?",
+          "question": "You have a G1 and three people want a ride. Who may sit beside you in the front?",
           "image": null,
           "options": [
-            "Any passenger wearing a seatbelt",
-            "Any family member",
-            "Only the accompanying driver",
-            "Nobody"
+            "The accompanying driver and nobody else",
+            "Whoever gets there first",
+            "The oldest passenger",
+            "Any passenger over 18"
           ],
-          "correct_option": 2,
-          "explanation": "The accompanying driver is the only person who can be in the front seat with a G1 driver."
+          "correct_option": 0,
+          "explanation": "The front seat is reserved for the accompanying driver. Everyone else sits in the back, one person to each working seat belt.",
+          "source": "O. Reg. 340/94, s. 5"
         },
         {
           "id": 53,
-          "question": "When may a G1 driver drive on a 400-series highway with a limit over 80 km/h?",
+          "question": "With a G1, when could you practise on Highway 401 where the limit is 100 km/h?",
           "image": null,
           "options": [
-            "When accompanied by a driving instructor",
-            "When accompanied by any Class G driver",
-            "On weekends only",
-            "After holding a G1 for six months"
+            "After six months of practice",
+            "On Sundays, when it is quiet",
+            "With a parent who has a full licence",
+            "With a licensed Ontario driving instructor beside you"
           ],
-          "correct_option": 0,
-          "explanation": "G1 drivers must stay off these highways unless the accompanying driver is a driving instructor."
+          "correct_option": 3,
+          "explanation": "G1 drivers are kept off 400-series highways posted above 80 km/h, and off roads such as the QEW. A licensed instructor in the passenger seat is the one exception.",
+          "source": "O. Reg. 340/94, s. 5"
         },
         {
           "id": 54,
-          "question": "When following another vehicle at night, you should use low beams when you are within:",
+          "question": "It is dark and you are catching up to a car. How close can you get before you must be on low beams?",
+          "image": null,
+          "options": [
+            "20 metres",
+            "60 metres",
+            "120 metres",
+            "250 metres"
+          ],
+          "correct_option": 1,
+          "explanation": "High beams in someone's mirrors can blind them, so dim yours once you are within 60 metres. The exception is while you are overtaking.",
+          "source": "Highway Traffic Act, s. 168"
+        },
+        {
+          "id": 55,
+          "question": "A car is coming toward you at night and your high beams are on. By what distance must you have dimmed them?",
           "image": null,
           "options": [
             "30 metres",
             "60 metres",
-            "110 metres",
-            "200 metres"
+            "150 metres",
+            "400 metres"
           ],
-          "correct_option": 1,
-          "explanation": "Use low beams when you are less than 60 metres behind another vehicle, unless you are passing it."
-        },
-        {
-          "id": 55,
-          "question": "You should switch from high beams to low beams when an oncoming vehicle is within:",
-          "image": null,
-          "options": [
-            "50 metres",
-            "75 metres",
-            "100 metres",
-            "150 metres"
-          ],
-          "correct_option": 3,
-          "explanation": "Switch to low beams within 150 metres of an oncoming vehicle."
+          "correct_option": 2,
+          "explanation": "Dim them no later than 150 metres away. Meeting high beams can leave a driver unable to see for several seconds.",
+          "source": "Highway Traffic Act, s. 168"
         },
         {
           "id": 56,
-          "question": "When must your headlights be on?",
+          "question": "The sun sets at 8:00 p.m. By what time must your headlights be on, even in clear weather?",
           "image": null,
           "options": [
-            "Only when it is completely dark",
-            "From sunset to sunrise only",
-            "From one-half hour before sunset to one-half hour after sunrise, and in poor light",
-            "Only on roads without street lights"
+            "7:30 p.m.",
+            "8:00 p.m.",
+            "8:30 p.m.",
+            "When street lights come on"
           ],
-          "correct_option": 2,
-          "explanation": "Headlights are required from one-half hour before sunset to one-half hour after sunrise, and whenever poor light keeps you from clearly seeing 150 metres."
+          "correct_option": 0,
+          "explanation": "Lights are required from half an hour before sunset until half an hour after sunrise. They are also required whenever you cannot see clearly for 150 metres.",
+          "source": "Highway Traffic Act, s. 62"
         },
         {
           "id": 57,
-          "question": "If you are coming from behind a stopped school bus with its red lights flashing, stop at least:",
+          "question": "A stopped school bus ahead of you has its red lights on. How much space must you leave when you stop?",
           "image": null,
           "options": [
-            "5 metres away",
-            "10 metres away",
-            "15 metres away",
-            "20 metres away"
+            "Two metres",
+            "Five metres",
+            "Ten metres",
+            "Twenty metres"
           ],
           "correct_option": 3,
-          "explanation": "Stop at least 20 metres behind the bus. Do not go until it moves or the lights stop flashing."
+          "explanation": "Leave at least 20 metres. Children crossing behind or beside the bus need that space.",
+          "source": "Highway Traffic Act, s. 175 (12.2)"
         },
         {
           "id": 58,
-          "question": "How many demerit points will you get for failing to stop for a school bus?",
+          "question": "A driver is convicted of passing a school bus while its red lights were flashing. How many demerit points is that?",
           "image": null,
           "options": [
-            "Six",
             "Two",
             "Three",
-            "Four"
+            "Six",
+            "Nine"
           ],
-          "correct_option": 0,
-          "explanation": "Failing to stop for a school bus carries six demerit points and heavy fines, even for a first offence."
+          "correct_option": 2,
+          "explanation": "Six points, among the highest for any offence. Four or more also means an automatic licence suspension for a G1 or G2 driver.",
+          "source": "O. Reg. 339/94, Table; O. Reg. 340/94, s. 9"
         },
         {
           "id": 59,
-          "question": "If a train is coming, how far from the nearest rail or gate must you stop?",
+          "question": "Lights are flashing at a railway crossing with no painted stop line. What is the closest you may stop to the first rail?",
           "image": null,
           "options": [
-            "At least one metre",
-            "At least two metres",
-            "At least five metres",
-            "At least 20 metres"
+            "Five metres",
+            "Two metres",
+            "One metre",
+            "Half a metre"
           ],
-          "correct_option": 2,
-          "explanation": "Stop at least five metres from the nearest rail or gate, and do not cross until you are sure all trains have passed."
+          "correct_option": 0,
+          "explanation": "Stay at least five metres back. Trains are wider than their tracks. Never drive around a lowered gate.",
+          "source": "Highway Traffic Act, s. 163, 164"
         },
         {
           "id": 60,
-          "question": "You must not park within what distance of a fire hydrant?",
+          "question": "You find a space close to a fire hydrant. How much distance must you leave?",
           "image": null,
           "options": [
+            "Half a metre",
             "One metre",
-            "Three metres",
-            "Six metres",
-            "Nine metres"
+            "Two metres",
+            "Three metres"
           ],
-          "correct_option": 1,
-          "explanation": "Do not park within three metres of a fire hydrant."
+          "correct_option": 3,
+          "explanation": "Keep three metres clear so that fire crews can connect their hoses. City by-laws can ask for more.",
+          "source": "Reg. 604 (Parking); municipal by-laws"
         },
         {
           "id": 61,
-          "question": "How close to an intersection controlled by traffic lights may you park?",
+          "question": "You are parking on a street that leads to a set of traffic lights. How far from the intersection must you be?",
           "image": null,
           "options": [
-            "No closer than 3 metres",
-            "No closer than 6 metres",
-            "No closer than 9 metres",
-            "No closer than 15 metres"
+            "At least 3 metres",
+            "At least 15 metres",
+            "At least 6 metres",
+            "At least 40 metres"
           ],
-          "correct_option": 3,
-          "explanation": "Do not park within 15 metres of an intersection with traffic lights, or within nine metres of one without."
+          "correct_option": 1,
+          "explanation": "A parked car near the lights blocks the view, so leave 15 metres. Without traffic lights the distance is nine metres. Local by-laws can differ.",
+          "source": "Reg. 604 (Parking); municipal by-laws"
         },
         {
           "id": 62,
-          "question": "When may you turn right on a red light?",
+          "question": "You face a red light and want to turn right. There is no sign about turning. What is allowed?",
           "image": null,
           "options": [
-            "After a complete stop, when the way is clear and no sign prohibits it",
-            "Any time, if you slow down first",
-            "Only when a green arrow appears",
-            "Never"
+            "Turning without stopping if the road is empty",
+            "Nothing until the light is green",
+            "Turning after a full stop, once you have given way to everyone",
+            "Turning only from a bus lane"
           ],
-          "correct_option": 0,
-          "explanation": "Unless a sign says not to, you may turn right on red after a complete stop. Yield to pedestrians and others using the road."
+          "correct_option": 2,
+          "explanation": "Come to a complete stop, let pedestrians and traffic go, then turn if there is room.",
+          "source": "Highway Traffic Act, s. 144 (19)"
         },
         {
           "id": 63,
-          "question": "What must you do at a flashing red light?",
+          "question": "What is a flashing red light at an intersection equal to?",
           "image": null,
           "options": [
-            "Slow down and proceed with caution",
-            "Wait until it turns green",
-            "Come to a complete stop, then go when it is safe",
-            "Yield only to vehicles on your left"
+            "A stop sign",
+            "A yield sign",
+            "A broken signal you can ignore",
+            "A green light for buses"
           ],
-          "correct_option": 2,
-          "explanation": "You must come to a complete stop at a flashing red light and move through only when it is safe."
+          "correct_option": 0,
+          "explanation": "Stop completely, give way to anyone too close, and then drive on.",
+          "source": "Highway Traffic Act, s. 144 (21)"
         },
         {
           "id": 64,
-          "question": "You are approaching a light that turns yellow. What must you do?",
+          "question": "The light changes from green to yellow as you approach. What does the law ask of you?",
           "image": null,
           "options": [
-            "Speed up to clear the intersection",
-            "Stop if you can do so safely; otherwise go with caution",
-            "Always continue at the same speed",
-            "Sound your horn and continue"
+            "Speed up before it turns red",
+            "Stop, if there is room to do it safely",
+            "Keep your speed without looking",
+            "Stop at once, even inside the intersection"
           ],
           "correct_option": 1,
-          "explanation": "A yellow light means the red light is about to appear. Stop if you can do so safely; otherwise, go with caution."
+          "explanation": "Yellow means stop when you safely can. If you are too close to stop, continue with care.",
+          "source": "Highway Traffic Act, s. 144 (15)"
         },
         {
           "id": 65,
-          "question": "Traffic lights are out because of a power failure. How should you use the intersection?",
+          "question": "A storm has knocked out the power and the traffic lights are dark. How do you treat the intersection?",
           "image": null,
           "options": [
-            "Vehicles on the wider road go first",
-            "Drive through without stopping",
-            "Wait until the power returns",
-            "As if it had all-way stop signs"
+            "As if your light were green",
+            "As if it were a roundabout",
+            "As closed to all traffic",
+            "As an all-way stop"
           ],
           "correct_option": 3,
-          "explanation": "When lights are not working, use the intersection as you would one with all-way stop signs."
+          "explanation": "Everyone stops, then goes in turn. If a police officer is directing traffic, follow the officer.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 66,
-          "question": "In a roundabout, who has the right-of-way?",
+          "question": "You are waiting to enter a roundabout and a car is coming around from your left. Who goes first?",
           "image": null,
           "options": [
-            "Traffic already in the roundabout",
-            "Traffic entering the roundabout",
-            "The largest vehicle",
-            "Vehicles on the right"
+            "You, because you are on the right",
+            "Whoever is faster",
+            "The car already in the roundabout",
+            "The car with more passengers"
           ],
-          "correct_option": 0,
-          "explanation": "Traffic in the roundabout has the right-of-way. Look left and wait for a safe gap before entering."
+          "correct_option": 2,
+          "explanation": "Vehicles inside have priority. Wait for a gap, then enter to the right.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 67,
-          "question": "When passing a cyclist, drivers must leave a minimum distance, where practical, of:",
+          "question": "You are about to pass someone on a bicycle. How much room must you leave, wherever practical?",
           "image": null,
           "options": [
-            "30 centimetres",
-            "Half a metre",
-            "One metre",
-            "Three metres"
+            "One metre or more",
+            "The width of your mirror",
+            "Thirty centimetres",
+            "No set amount"
           ],
-          "correct_option": 2,
-          "explanation": "Drivers must leave at least one metre when passing a cyclist."
+          "correct_option": 0,
+          "explanation": "Leave at least one metre and keep that space until you are safely past. If you cannot, stay behind.",
+          "source": "Highway Traffic Act, s. 148 (6.1)"
         },
         {
           "id": 68,
-          "question": "An emergency vehicle is approaching with lights flashing or siren sounding. You must:",
+          "question": "An ambulance with its siren on is coming up behind you on a two-way street. What should you do?",
           "image": null,
           "options": [
-            "Speed up to stay ahead of it",
-            "Pull as near as practical to the right-hand edge of the road and stop",
-            "Stop immediately wherever you are",
-            "Continue slowly in your lane"
+            "Drive faster to clear the way",
+            "Brake hard in your lane",
+            "Turn left across the road",
+            "Move to the right edge, clear of intersections, and stop"
           ],
-          "correct_option": 1,
-          "explanation": "Stop as near as practical to the right-hand curb or edge of the road, clear of intersections. On a one-way road or divided highway with more than two lanes, move to the closest edge."
+          "correct_option": 3,
+          "explanation": "Get out of the way and stay stopped until it has passed. Look for a second emergency vehicle before you pull out.",
+          "source": "Highway Traffic Act, s. 159"
         },
         {
           "id": 69,
-          "question": "How closely may you follow a fire vehicle responding to an alarm?",
+          "question": "A fire truck with its siren on is racing to a call ahead of you. How far back must you stay?",
           "image": null,
           "options": [
-            "No closer than 30 metres",
-            "No closer than 60 metres",
-            "No closer than 100 metres",
-            "No closer than 150 metres"
+            "10 metres",
+            "150 metres",
+            "50 metres",
+            "25 metres"
           ],
-          "correct_option": 3,
-          "explanation": "It is illegal to follow within 150 metres of a fire vehicle responding to an alarm."
+          "correct_option": 1,
+          "explanation": "Keep 150 metres or more behind it. It may stop suddenly, and crews need space to work.",
+          "source": "Highway Traffic Act, s. 159"
         },
         {
           "id": 70,
-          "question": "What does a solid line at the left of your lane mean?",
+          "question": "The line on your side of the centre is solid. What is it telling you?",
           "image": null,
           "options": [
-            "It is unsafe to pass",
-            "You may pass if the way is clear",
-            "Your lane is about to end",
-            "The lane is for turning only"
+            "Your lane ends soon",
+            "You may pass at any time",
+            "Overtaking here is not safe",
+            "Only buses use this lane"
           ],
-          "correct_option": 0,
-          "explanation": "A solid line at the left of your lane means it is unsafe to pass. A broken line means you may pass if the way is clear."
+          "correct_option": 2,
+          "explanation": "A solid line next to you means stay in your lane. A broken line next to you means you may pass when the way is clear.",
+          "source": "Instructor to confirm"
         }
       ]
     },
     {
-      "name": "Handbook Sample Questions",
+      "name": "Driving Judgement",
       "section": "rules",
       "image": "lib/assets/images/signs/school_zone.png",
       "questions": [
         {
           "id": 31,
-          "question": "To get your vehicle out of a skid, you should first:",
+          "question": "The back of your car slides out on an icy curve. What gives you the best chance of regaining control?",
           "image": null,
           "options": [
-            "Steer straight ahead.",
-            "Steer in the opposite direction of the skid.",
-            "Steer in the direction you want to go.",
-            "Apply brakes hard."
+            "Lock the wheels with the brakes",
+            "Come off the pedals and steer where you want the car to go",
+            "Turn the wheel sharply the other way and accelerate",
+            "Take your hands off the wheel"
           ],
-          "correct_option": 2,
-          "explanation": "Ease off the accelerator or brake and continue to steer in the direction you wish to go. Hard braking can make a skid worse."
+          "correct_option": 1,
+          "explanation": "Tires need to roll to grip. Coming off the pedals lets them, and looking and steering toward your path brings the car back in line.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 32,
-          "question": "When may you lend your driver's licence?",
+          "question": "A friend forgot their licence and asks to use yours for the evening. What is the legal answer?",
           "image": null,
           "options": [
-            "In emergencies.",
-            "To a person learning to drive.",
-            "It is not permitted.",
-            "For identification purposes."
+            "Fine, if you look alike",
+            "Fine, for one night",
+            "Fine, if you are in the car",
+            "No, a licence may never be shared"
           ],
-          "correct_option": 2,
-          "explanation": "Lending your driver's licence is not permitted under any circumstances."
+          "correct_option": 3,
+          "explanation": "Letting anyone else use your licence is an offence, and so is using someone else's.",
+          "source": "Highway Traffic Act, s. 35"
         },
         {
           "id": 33,
-          "question": "What must a driver do before entering a highway from a private road or driveway?",
+          "question": "You are pulling out of a gas station onto a main road. Who has to wait?",
           "image": null,
           "options": [
-            "Enter or cross the highway as quickly as possible.",
-            "Yield right-of-way to all vehicles approaching on the highway.",
-            "Sound horn and proceed with caution.",
-            "Give hand signal then take right-of-way."
+            "You do, until nobody is close enough to be put at risk",
+            "Traffic on the main road, if you signal",
+            "Whoever arrives second",
+            "Only drivers turning left"
           ],
-          "correct_option": 1,
-          "explanation": "When entering a road from a private road or driveway, you must yield to vehicles on the road and pedestrians on the sidewalk."
+          "correct_option": 0,
+          "explanation": "Traffic already on the road has priority over anyone leaving a driveway or private property. Watch the sidewalk for pedestrians too.",
+          "source": "Highway Traffic Act, s. 139"
         },
         {
           "id": 34,
-          "question": "Never change lanes in traffic without:",
+          "question": "Your mirrors show an empty lane beside you. What else belongs in a safe lane change?",
           "image": null,
           "options": [
-            "Looking in the rear view mirror only.",
-            "Giving proper signal and looking to make sure the move can be made safely.",
-            "Blowing your horn and looking to the rear.",
-            "Decreasing speed and giving correct signal."
+            "A touch of the brakes",
+            "A tap on the horn",
+            "A signal and a look over your shoulder",
+            "A burst of speed"
           ],
-          "correct_option": 1,
-          "explanation": "Change lanes only after signalling, checking your mirrors and looking over your shoulder into your blind spot."
+          "correct_option": 2,
+          "explanation": "Mirrors miss the area beside the car. The shoulder check covers it, and the signal warns others.",
+          "source": "Highway Traffic Act, s. 142; Instructor to confirm"
         },
         {
           "id": 35,
-          "question": "When the driver of another vehicle is about to overtake and pass your vehicle, you must:",
+          "question": "A faster driver starts to overtake you on a two-lane road. How do you help?",
           "image": null,
           "options": [
-            "Speed up so that passing is not necessary.",
-            "Move to the left to prevent passing.",
-            "Signal to the other driver not to pass.",
-            "Move to the right and allow such vehicle to pass."
+            "Speed up a little",
+            "Keep right, and do not accelerate",
+            "Drift toward the centre line",
+            "Wave the driver past, then brake hard"
           ],
-          "correct_option": 3,
-          "explanation": "When faster traffic wants to pass you, move to the right and let it pass safely. Never speed up while being passed."
+          "correct_option": 1,
+          "explanation": "The sooner the driver gets past, the less time is spent in the oncoming lane. Holding or easing your speed keeps that time short.",
+          "source": "Highway Traffic Act, s. 148; Instructor to confirm"
         },
         {
           "id": 36,
-          "question": "When you are deciding whether or not to make a U-turn, your first consideration should be to check:",
+          "question": "You are thinking of making a U-turn. What should settle the question before anything else?",
           "image": null,
           "options": [
-            "Traffic regulations.",
-            "Presence of trees, fire hydrants or poles near the curb.",
-            "Turning radius of your car.",
-            "Height of curb."
+            "How wide the road is",
+            "Whether other drivers are watching",
+            "How tight your car can turn",
+            "Whether it is legal at that spot"
           ],
-          "correct_option": 0,
-          "explanation": "Before making a U-turn, first check that there is no sign saying not to."
+          "correct_option": 3,
+          "explanation": "Signs may ban it, and so does the law on curves, near hilltops, close to railway crossings and near bridges or tunnels that block the view.",
+          "source": "Highway Traffic Act, s. 143"
         },
         {
           "id": 37,
-          "question": "It is more dangerous to drive at the maximum speed limit at night than during daytime as:",
+          "question": "Why can a speed that feels fine at noon be too fast at midnight?",
           "image": null,
           "options": [
-            "Your reaction time is slower at night.",
-            "You cannot see as far ahead at night.",
-            "Some drivers unlawfully drive with parking lights only.",
-            "The roadways are more apt to be slippery at night."
+            "Engines lose power in cool air",
+            "Tires always slip after dark",
+            "Your headlights show only a short part of the road",
+            "Speed limits drop at sunset"
           ],
-          "correct_option": 1,
-          "explanation": "At night you cannot see as far ahead, even with headlights, so you have less distance in which to stop."
+          "correct_option": 2,
+          "explanation": "You have to be able to stop inside the distance you can see. In the dark, that distance shrinks to the reach of your lights.",
+          "source": "Instructor to confirm"
         },
         {
           "id": 38,
-          "question": "You should under all conditions drive at a speed which will allow you to:",
+          "question": "How do you judge the right speed in heavy snow?",
           "image": null,
           "options": [
-            "Stop within 150 metres (500 feet).",
-            "Stop within 90 metres (300 feet).",
-            "Stop within 60 metres (200 feet).",
-            "Stop within a safe distance."
+            "You could stop in time for whatever appears ahead",
+            "It matches the posted limit",
+            "It keeps up with the fastest car",
+            "It feels comfortable"
           ],
-          "correct_option": 3,
-          "explanation": "Always drive at a speed that will let you stop safely. That may mean driving below the limit in bad weather or heavy traffic."
+          "correct_option": 0,
+          "explanation": "The posted limit assumes good conditions. If you could not stop within the road you can see, you are going too fast.",
+          "source": "Highway Traffic Act, s. 130; Instructor to confirm"
         }
       ]
     }

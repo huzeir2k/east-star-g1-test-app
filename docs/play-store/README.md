@@ -6,10 +6,8 @@ The listing text is in [`listing.md`](listing.md), the images are in
 
 ## Before the first upload
 
-- [ ] Get a commercial licence for the handbook's text and images from the
-      King's Printer: Copyright@ontario.ca, 416-326-5153. See
-      [Ontario's copyright page](https://www.ontario.ca/page/copyright-information).
-- [ ] Have a driving instructor check every question and explanation.
+- [ ] Have a driving instructor approve every question, explanation and sign
+      drawing in writing.
 - [ ] Fill in the contact email and date in `privacy-policy.html`, then put it
       at a public address.
 - [ ] Open a Play Console account. An organization account needs a D-U-N-S
@@ -82,7 +80,8 @@ flutter build appbundle --release --dart-define=AI_COACH_URL=https://your-server
 It also needs the internet permission, which release builds don't have: add it
 to `android/app/src/main/AndroidManifest.xml`.
 
-Before doing that, host the server over HTTPS with access control and rate
+Before doing that, check that the AI provider's terms allow users under 18,
+because G1 drivers can be 16. Host the server over HTTPS with access control and rate
 limits, limit request and history sizes, restrict which websites can call it,
 add a way to report answers inside the app, and update the privacy
 policy and the Data safety form: messages go to the server and to Google Gemini.

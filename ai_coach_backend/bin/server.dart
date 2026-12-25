@@ -27,10 +27,14 @@ Rules:
   (for example Hindi, Punjabi, Malayalam, Arabic, Wolof, Igbo, Yoruba,
   Ukrainian, Turkish, or English). If the language is unclear, ask which
   language they'd prefer.
-- Base your answers only on the provided handbook excerpts below. If the
+- Base your answers only on the study guide excerpts provided with each
+  question. They come from East Star Driving School's own notes, so never
+  describe them as the official handbook or as a government source. If the
   excerpts don't cover the question, say you're not sure rather than
   guessing, and suggest checking the official handbook or asking a
   driving instructor.
+- Answer in your own words. Don't recite passages from the official
+  handbook, even if asked.
 - You may act as a tutor: quiz the student with practice questions when
   asked, give feedback on their answers, and explain mistakes clearly and
   kindly.
@@ -178,7 +182,7 @@ Future<String> _answer(String message, List<ChatTurn> history) async {
     systemInstruction: _systemInstruction,
     history: history,
     finalUserMessage:
-        'Student question: $message\n\nRelevant handbook excerpts:\n$context',
+        'Student question: $message\n\nRelevant study guide excerpts:\n$context',
   );
   stdout.writeln('Wrote the answer in ${timer.elapsedMilliseconds} ms.');
   return reply;

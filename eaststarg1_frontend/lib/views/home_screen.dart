@@ -229,9 +229,8 @@ class _Disclaimer extends StatelessWidget {
   Widget build(BuildContext context) {
     return SelectableText(
       'A study aid from East Star Driving School. Not affiliated with, or '
-      'endorsed by, the Government of Ontario or DriveTest. Based on the '
-      "Official MTO Driver's Handbook: "
-      'ontario.ca/document/official-mto-drivers-handbook',
+      'endorsed by, the Government of Ontario or DriveTest. For the law '
+      'itself, see the Highway Traffic Act: ontario.ca/laws/statute/90h08',
       style: Theme.of(context)
           .textTheme
           .bodyMedium

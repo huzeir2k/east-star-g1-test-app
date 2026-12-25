@@ -24,7 +24,7 @@ Paste these into Play Console under **Grow > Store presence > Main store listing
     NOT A GOVERNMENT APP
     This app is a study aid from East Star Driving School. It is not affiliated with, endorsed by, or representing the Government of Ontario, the Ministry of Transportation or DriveTest. Practice questions are not the questions on the real test.
 
-    Source of information: The Official Ministry of Transportation (MTO) Driver's Handbook, https://www.ontario.ca/document/official-mto-drivers-handbook
+    Source of information: Ontario's Highway Traffic Act and its regulations, https://www.ontario.ca/laws/statute/90h08
 
 **Graphics** (in `graphics/`)
 

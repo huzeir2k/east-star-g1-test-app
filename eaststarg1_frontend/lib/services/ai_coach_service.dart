@@ -19,7 +19,7 @@ class AiCoachException implements Exception {
 
 /// Talks to the AI Coach backend (see `ai_coach_backend/` at the repo
 /// root). The backend holds the Gemini API key and does the
-/// retrieval-augmented lookup against the handbook; this service only
+/// retrieval-augmented lookup against the study guide; this service only
 /// sends/receives plain chat messages over HTTP.
 class AiCoachService {
   /// Set with `--dart-define=AI_COACH_URL=http://192.168.1.23:8080`.

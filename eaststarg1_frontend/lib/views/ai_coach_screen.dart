@@ -8,7 +8,7 @@ import '../theme.dart';
 import 'widgets.dart';
 
 /// A chat-style screen where students can ask the AI Coach questions
-/// about the handbook in any language, or ask to be quizzed.
+/// about the rules of the road in any language, or ask to be quizzed.
 class AiCoachScreen extends StatefulWidget {
   const AiCoachScreen({super.key});
 
@@ -23,8 +23,8 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
   final List<ChatMessage> _messages = [
     ChatMessage(
       isUser: false,
-      text: 'Hi! I\'m your AI Coach. Ask me anything about the G1 '
-          'handbook \u2014 road signs, right-of-way, speed limits, and '
+      text: 'Hi! I\'m your AI Coach. Ask me anything about the '
+          'G1 test \u2014 road signs, right-of-way, speed limits, and '
           'more \u2014 in any language you like. You can also ask me to '
           'quiz you!',
     ),

@@ -1,10 +1,12 @@
 # AI Coach Backend
 
 A tiny local server that powers the "AI Coach" feature in the East Star G1
-app. It answers student questions about the MTO Driver's Handbook, in
+app. It answers student questions about Ontario's rules of the road, in
 whatever language the student asks in, using a RAG (Retrieval-Augmented
-Generation) pipeline over the handbook text — so answers stay grounded in
-the actual handbook instead of the model guessing.
+Generation) pipeline over `data/handbook.txt` — so answers stay grounded in
+it instead of the model guessing. That file is East Star's own study guide,
+written from the Highway Traffic Act and its regulations. It isn't the MTO
+handbook.
 
 This is a **separate Dart project** (not part of the Flutter app) so the
 Flutter app never has to bundle an API key. It talks to Google's Gemini API

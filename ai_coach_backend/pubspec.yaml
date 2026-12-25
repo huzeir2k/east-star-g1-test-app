@@ -1,8 +1,8 @@
 name: ai_coach_backend
 description: >
   Local RAG backend for the East Star G1 AI Coach. Chunks and embeds the
-  MTO Driver's Handbook, then answers student questions (in any language)
-  using Gemini, grounded only in the handbook content.
+  school's own study guide, then answers student questions (in any language)
+  using Gemini, grounded only in the study guide.
 publish_to: 'none'
 version: 1.0.0
 
