@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart' show debugPrint, kIsWeb, kReleaseMode;
 import 'package:http/http.dart' as http;
 
 import '../models/chat_message.dart';
+import '../models/coach_usage.dart';
 
 /// A failure with a [message] that is safe to show to students.
 class AiCoachException implements Exception {
@@ -16,6 +17,16 @@ class AiCoachException implements Exception {
   @override
   String toString() => message;
 }
+
+/// No more questions are accepted today.
+class AiCoachLimitException implements Exception {
+  final CoachUsage usage;
+
+  const AiCoachLimitException(this.usage);
+}
+
+/// An answer, and what's left after it.
+typedef CoachReply = ({String answer, CoachUsage usage});
 
 /// Talks to the AI Coach backend (see `ai_coach_backend/` at the repo
 /// root). The backend holds the Gemini API key and does the
@@ -47,13 +58,42 @@ class AiCoachService {
     return 'http://localhost:8080';
   }
 
-  Future<String> ask(String message, List<ChatMessage> history) async {
+  /// How many questions are left, or null if the server can't be reached.
+  Future<CoachUsage?> usage(String studentId) async {
+    try {
+      final response = await _client.get(
+        Uri.parse('$baseUrl/usage'),
+        headers: {'X-Student-Id': studentId},
+      ).timeout(const Duration(seconds: 10));
+      if (response.statusCode == 200) return _readUsage(response);
+      debugPrint('AI Coach usage returned ${response.statusCode}');
+    } catch (e) {
+      debugPrint('Could not get AI Coach usage: $e');
+    }
+    return null;
+  }
+
+  static CoachUsage _readUsage(http.Response response) {
+    final json = jsonDecode(response.body) as Map<String, dynamic>;
+    return CoachUsage.fromJson(json['usage'] as Map<String, dynamic>);
+  }
+
+  /// Throws an [AiCoachLimitException] if today's questions are used up, or
+  /// an [AiCoachException] if there's no answer for another reason.
+  Future<CoachReply> ask(
+    String message,
+    List<ChatMessage> history, {
+    required String studentId,
+  }) async {
     final http.Response response;
     try {
       response = await _client
           .post(
             Uri.parse('$baseUrl/ask'),
-            headers: {'Content-Type': 'application/json'},
+            headers: {
+              'Content-Type': 'application/json',
+              'X-Student-Id': studentId,
+            },
             body: jsonEncode({
               'message': message,
               'history': [
@@ -74,6 +114,18 @@ class AiCoachService {
       );
     }
 
+    if (response.statusCode == 429) {
+      final CoachUsage usage;
+      try {
+        usage = _readUsage(response);
+      } catch (e) {
+        throw const AiCoachException(
+          'The AI Coach is busy right now. Please try again later.',
+        );
+      }
+      throw AiCoachLimitException(usage);
+    }
+
     if (response.statusCode != 200) {
       debugPrint('AI Coach returned ${response.statusCode}: ${response.body}');
       throw AiCoachException(switch (response.statusCode) {
@@ -87,7 +139,9 @@ class AiCoachService {
     try {
       final decoded = jsonDecode(response.body) as Map<String, dynamic>;
       final answer = (decoded['answer'] as String).trim();
-      if (answer.isNotEmpty) return answer;
+      if (answer.isNotEmpty) {
+        return (answer: answer, usage: _readUsage(response));
+      }
     } catch (e) {
       debugPrint('AI Coach sent an unreadable answer: $e');
     }

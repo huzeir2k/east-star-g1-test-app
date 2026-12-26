@@ -14,6 +14,10 @@ const int maxHistoryTurns = 10;
 /// some languages.
 const int maxMessageLength = 4000;
 
+/// Longest earlier turn sent to the model, so a made-up history can't run up
+/// the cost. Longer ones are cut.
+const int maxTurnLength = 6000;
+
 /// Longest piece of each earlier turn used when searching the handbook.
 const int _maxContextChars = 500;
 
@@ -26,6 +30,14 @@ List<ChatTurn> trimHistory(
   return history
       .sublist(max(0, history.length - maxTurns))
       .skipWhile((turn) => turn.role != 'user')
+      .map(
+        (turn) => turn.text.length <= maxTurnLength
+            ? turn
+            : ChatTurn(
+                role: turn.role,
+                text: turn.text.substring(0, maxTurnLength),
+              ),
+      )
       .toList();
 }
 
@@ -41,9 +53,11 @@ String buildSearchQuery(String message, List<ChatTurn> history) {
     return null;
   }
 
-  return [lastFrom('user'), lastFrom('model'), message]
-      .whereType<String>()
-      .join('\n');
+  return [
+    lastFrom('user'),
+    lastFrom('model'),
+    message,
+  ].whereType<String>().join('\n');
 }
 
 /// The end of [text], where a quiz question or conclusion usually is.

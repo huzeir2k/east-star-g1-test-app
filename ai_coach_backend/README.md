@@ -47,11 +47,29 @@ Optional environment variables:
 |---|---|---|
 | `PORT` | `8080` | Port to listen on |
 | `HOST` | `127.0.0.1` | Set to `0.0.0.0` to let other devices on your network connect |
+| `DAILY_LIMIT_PER_STUDENT` | `15` | Questions each student can ask a day |
+| `DAILY_LIMIT_PER_NETWORK` | `150` | Questions a day from one network address, such as a school's Wi-Fi |
+| `DAILY_LIMIT_TOTAL` | `500` | Questions a day from everyone together |
+| `TRUST_PROXY` | off | Set to `1` only if your host puts a proxy in front of the server and adds the visitor's address to the end of `X-Forwarded-For`. Without it, everyone behind that proxy counts as one network |
 | `GEMINI_CHAT_MODEL` | `gemini-3.5-flash-lite` | Gemini model that writes the answers |
+
+## Daily limits
+
+Counts reset at midnight Ontario time, by the server's clock. Only answered
+questions count towards a student's limit. Today's counts are kept in
+`data/usage.json` so a restart doesn't clear them, which means the server needs
+storage that survives restarts and only one copy of it can run. Network counts
+are kept in memory only.
+
+A student is a random ID made by the app, so reinstalling the app gives a new
+one. The network and total limits still apply.
 
 Run the tests with `dart test`. They don't need an API key.
 
 ## API
+
+Every request except `/health` needs an `X-Student-Id` header of 16 to 64
+letters, digits, `-` or `_`.
 
 `POST /ask`
 ```json
@@ -65,10 +83,22 @@ Run the tests with `dart test`. They don't need an API key.
 ```
 Response:
 ```json
-{ "answer": "..." }
+{
+  "answer": "...",
+  "usage": {
+    "limit": 15,
+    "remaining": 12,
+    "day": "2026-12-25",
+    "opensInSeconds": 12000,
+    "closedBy": null
+  }
+}
 ```
+`closedBy` is `student`, `network` or `everyone` once that limit is reached.
+`GET /usage` returns the same `usage` without asking anything.
+
 Errors return `{ "error": "..." }` with status 400 (bad or too-long message),
-503 (busy), 504 (too slow) or 500. The details are printed in the server's
+413 (request too large), 429 (daily limit reached, with `usage`), 503 (busy), 504 (too slow) or 500. The details are printed in the server's
 terminal only.
 
 ## Connecting the Flutter app
@@ -85,5 +115,6 @@ terminal only.
 
 This server is meant for local development/testing. To make the AI Coach
 work without your computer running, you'd deploy this server somewhere
-reachable and point the app at that URL. Add access control and rate limits
-first: as it stands, anyone who can reach it can use up your Gemini quota.
+reachable and point the app at that URL. Add access control
+first: the daily limits cap the cost, but anyone who can reach the server can
+use up the day's questions.

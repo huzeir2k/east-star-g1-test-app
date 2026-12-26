@@ -21,6 +21,9 @@ const Duration _replyTimeout = Duration(seconds: 40);
 /// Chat model used for AI Coach replies unless the server is told otherwise.
 const String defaultChatModel = 'gemini-3.5-flash-lite';
 
+/// Longest reply, including the model's thinking. Caps what one can cost.
+const int maxReplyTokens = 2048;
+
 /// Embedding model used to index the handbook and embed user questions.
 /// Must stay the same model for both steps so vectors are comparable.
 const String embeddingModel = 'gemini-embedding-001';
@@ -38,6 +41,10 @@ class GeminiException implements Exception {
     final status = statusCode;
     return status == null || status == 429 || status >= 500;
   }
+
+  /// Whether Gemini may have charged for the request. It doesn't charge for
+  /// ones it answers with an error status.
+  bool get mayHaveCost => statusCode == null || statusCode == 200;
 
   @override
   String toString() => 'GeminiException: $message';
@@ -61,6 +68,10 @@ class GeminiClient {
   /// Wait before the first retry. Doubles after each one.
   final Duration retryDelay;
 
+  /// Whether to retry after reaching Gemini's usage limit. Retries count
+  /// towards the limit too, so with many users they make it worse.
+  final bool retryWhenLimited;
+
   /// Called with a line for the log when a request fails.
   final void Function(String)? onLog;
 
@@ -71,6 +82,7 @@ class GeminiClient {
     this.chatModel = defaultChatModel,
     this.maxAttempts = 3,
     this.retryDelay = const Duration(seconds: 1),
+    this.retryWhenLimited = true,
     this.onLog,
     http.Client? httpClient,
   }) : _http = httpClient ?? http.Client();
@@ -82,12 +94,13 @@ class GeminiClient {
     required Duration timeout,
   }) async {
     var delay = retryDelay;
-    for (var attempt = 1;; attempt++) {
+    for (var attempt = 1; ; attempt++) {
       try {
         return await _postOnce(method, body, timeout);
       } on GeminiException catch (e) {
         onLog?.call('Attempt $attempt of $maxAttempts: ${e.message}');
-        if (!e.isTemporary || attempt >= maxAttempts) rethrow;
+        final limited = e.statusCode == 429 && !retryWhenLimited;
+        if (!e.isTemporary || limited || attempt >= maxAttempts) rethrow;
       }
       await Future<void>.delayed(delay);
       delay *= 2;
@@ -138,19 +151,18 @@ class GeminiClient {
   /// [taskType] should be `RETRIEVAL_DOCUMENT` when embedding handbook
   /// chunks ahead of time, and `RETRIEVAL_QUERY` when embedding a live
   /// user question, so the model optimizes the vectors for matching.
-  Future<List<double>> embedText(String text,
-      {required String taskType}) async {
-    final decoded = await _post(
-        '$embeddingModel:embedContent',
-        {
-          'content': {
-            'parts': [
-              {'text': text}
-            ]
-          },
-          'taskType': taskType,
-        },
-        timeout: _embedTimeout);
+  Future<List<double>> embedText(
+    String text, {
+    required String taskType,
+  }) async {
+    final decoded = await _post('$embeddingModel:embedContent', {
+      'content': {
+        'parts': [
+          {'text': text},
+        ],
+      },
+      'taskType': taskType,
+    }, timeout: _embedTimeout);
     final values = (decoded['embedding']['values'] as List<dynamic>)
         .map((v) => (v as num).toDouble())
         .toList();
@@ -169,36 +181,36 @@ class GeminiClient {
     required String finalUserMessage,
   }) async {
     final contents = [
-      ...history.map((turn) => {
-            'role': turn.role,
-            'parts': [
-              {'text': turn.text}
-            ],
-          }),
+      ...history.map(
+        (turn) => {
+          'role': turn.role,
+          'parts': [
+            {'text': turn.text},
+          ],
+        },
+      ),
       {
         'role': 'user',
         'parts': [
-          {'text': finalUserMessage}
+          {'text': finalUserMessage},
         ],
       },
     ];
 
-    final decoded = await _post(
-        '$chatModel:generateContent',
-        {
-          'systemInstruction': {
-            'parts': [
-              {'text': systemInstruction}
-            ],
-          },
-          'contents': contents,
-          // The handbook excerpts carry the facts, so a quick reply matters more
-          // than long reasoning.
-          'generationConfig': {
-            'thinkingConfig': {'thinkingLevel': 'low'},
-          },
-        },
-        timeout: _replyTimeout);
+    final decoded = await _post('$chatModel:generateContent', {
+      'systemInstruction': {
+        'parts': [
+          {'text': systemInstruction},
+        ],
+      },
+      'contents': contents,
+      // The handbook excerpts carry the facts, so a quick reply matters more
+      // than long reasoning.
+      'generationConfig': {
+        'thinkingConfig': {'thinkingLevel': 'low'},
+        'maxOutputTokens': maxReplyTokens,
+      },
+    }, timeout: _replyTimeout);
 
     // A blocked or cut-off reply can have no candidates, content or parts.
     final candidates = decoded['candidates'] as List<dynamic>? ?? [];

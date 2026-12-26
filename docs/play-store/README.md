@@ -84,4 +84,6 @@ Before doing that, check that the AI provider's terms allow users under 18,
 because G1 drivers can be 16. Host the server over HTTPS with access control and rate
 limits, limit request and history sizes, restrict which websites can call it,
 add a way to report answers inside the app, and update the privacy
-policy and the Data safety form: messages go to the server and to Google Gemini.
+policy and the Data safety form: messages go to the server and to Google Gemini,
+the server counts questions against a random ID made by the app, and the last
+two chats are kept on the phone.
