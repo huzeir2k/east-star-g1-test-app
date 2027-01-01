@@ -2,6 +2,10 @@
 data/handbook_index.json
 data/handbook_index.json.tmp
 
+# Today's question counts.
+data/usage.json
+data/usage.json.tmp
+
 # Dart/Pub artifacts
 .dart_tool/
 .packages

@@ -18,7 +18,7 @@ samples, guidance on mobile development, and a full API reference.
 ## AI Coach
 
 The "AI Coach" button in the app's home screen opens a chat where students
-can ask questions about the handbook, in any language, and get quizzed. It
+can ask questions about the rules of the road, in any language, and get quizzed. It
 talks to a small local backend (not bundled in the app) that keeps the AI
 provider's API key safe and does the retrieval-augmented lookup. See
 [`../ai_coach_backend/README.md`](../ai_coach_backend/README.md) for setup
@@ -34,7 +34,15 @@ flutter run --dart-define=AI_COACH_URL=http://192.168.1.23:8080
 ## Quiz content
 
 Questions live in `lib/assets/data.json`, with sign pictures in
-`lib/assets/images/signs/`. Questions, explanations and pictures come from
-the MTO Driver's Handbook. Confirm Ontario's reuse terms before publishing.
+`lib/assets/images/signs/`. Questions and explanations were written
+for this app, and `source` records the law behind each one. The sign pictures
+are generated from original drawings in `tool/signs/`:
+
+```
+pip install fonttools   # also needs rsvg-convert (librsvg)
+python3 tool/signs/generate.py IBMPlexSansCondensed-Bold.ttf \
+  tool/signs/svg lib/assets/images/signs
+```
+
 Each question needs a unique `id`; progress is saved against it, so don't
 reuse an old one for a different question.

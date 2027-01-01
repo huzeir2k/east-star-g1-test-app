@@ -1,8 +1,17 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
 }
+
+// The upload key's details. See docs/play-store/README.md. Never commit this file.
+val keystoreProperties = Properties().apply {
+    val file = rootProject.file("key.properties")
+    if (file.exists()) file.inputStream().use { load(it) }
+}
+val hasUploadKey = !keystoreProperties.isEmpty
 
 android {
     namespace = "ca.eaststardriving.g1"
@@ -28,12 +37,33 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        if (hasUploadKey) {
+            create("release") {
+                storeFile = file(keystoreProperties.getProperty("storeFile"))
+                storePassword = keystoreProperties.getProperty("storePassword")
+                keyAlias = keystoreProperties.getProperty("keyAlias")
+                keyPassword = keystoreProperties.getProperty("keyPassword")
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            // Without key.properties, fall back to the debug key so
+            // `flutter run --release` works. The check below stops that
+            // from producing a bundle, because Google Play rejects it.
+            signingConfig = signingConfigs.getByName(if (hasUploadKey) "release" else "debug")
         }
+    }
+}
+
+gradle.taskGraph.whenReady {
+    if (!hasUploadKey && hasTask(":app:bundleRelease")) {
+        throw GradleException(
+            "android/key.properties is missing, so the bundle can't be signed for " +
+                "Google Play. See docs/play-store/README.md."
+        )
     }
 }
 

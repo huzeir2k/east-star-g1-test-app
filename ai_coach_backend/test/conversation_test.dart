@@ -5,9 +5,9 @@ import 'package:test/test.dart';
 void main() {
   /// Alternating turns, starting with the user: '0', '1', '2', ...
   List<ChatTurn> turns(int count) => [
-        for (var i = 0; i < count; i++)
-          ChatTurn(role: i.isEven ? 'user' : 'model', text: '$i'),
-      ];
+    for (var i = 0; i < count; i++)
+      ChatTurn(role: i.isEven ? 'user' : 'model', text: '$i'),
+  ];
 
   test('short history is kept whole', () {
     expect(trimHistory(turns(4)).length, 4);
@@ -20,9 +20,16 @@ void main() {
     expect(trimmed.first.role, 'user');
   });
 
+  test('an oversized turn is cut', () {
+    final trimmed = trimHistory([ChatTurn(role: 'user', text: 'x' * 100000)]);
+    expect(trimmed.single.text.length, maxTurnLength);
+  });
+
   test('the first question is searched as it is', () {
     expect(
-        buildSearchQuery('What is a yield sign?', []), 'What is a yield sign?');
+      buildSearchQuery('What is a yield sign?', []),
+      'What is a yield sign?',
+    );
   });
 
   test('a follow-up is searched with the previous exchange', () {
